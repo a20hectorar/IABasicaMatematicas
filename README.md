@@ -27,3 +27,12 @@ public class OlaMundo : MonoBehaviour
 }
 
 ```
+
+##Cambios para a tarefa
+
+-Cambiamos as personaxes por un minion e tres vacas.
+-Engadimos unhas marcas que serán os puntos de inicio das vacas 1 e 2.
+-O minion podemos movelo normalmente co teclado.
+-Ao acercarse a unha das vacas, esta perseguiranos.
+-Ao alonxarnos un determinado espacio, as vacas deixarán de perseguirnos e entón as vacas 1 e 2 volven á súa marca de partida, a vaca 3 queda no sitio esperando.
+-Cada vaca ten unha velocidade distinta.
